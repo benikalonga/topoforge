@@ -1,0 +1,26 @@
+{
+  "name": "topoforge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "3D topology optimisation in the browser: finite elements, conjugate gradients, adjoint sensitivities and printable STL export.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}
